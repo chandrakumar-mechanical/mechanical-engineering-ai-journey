@@ -13,3 +13,6 @@ title block and BOM data into Excel.
 - [ ] Claude drawing extractor
 - [ ] Offline version (OCR + Ollama)
 - [ ] Machine learning basics
+
+## AutoCAD projects
+- [P02 Plummer block](03-autocad-projects/P02_Plummer_Block/) - half section, casting
