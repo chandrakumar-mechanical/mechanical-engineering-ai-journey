@@ -17,3 +17,4 @@ title block and BOM data into Excel.
 ## AutoCAD projects
 - [P01 Flanged coupling](03-autocad-projects/P01_Flanged_Coupling/) - section, keyway, fits
 - [P02 Plummer block](03-autocad-projects/P02_Plummer_Block/) - half section, casting
+- [P03 Sheet metal bracket](03-autocad-projects/P03_Sheet_Metal_Bracket/) - flat pattern, bend notes
