@@ -1,5 +1,7 @@
 ![Chandra Kumar K, Mechanical Design Engineer: AutoCAD drawings, SolidWorks, sheet metal, castings, BOM](images/banner.png)
 
+**Contact:** [LinkedIn - Chandra Kumar K](https://www.linkedin.com/in/chandra-kumar-k-mech) | Chennai, Tamil Nadu, India
+
 **Looking for:** Design Engineer, Mechanical Draftsman or Piping Design roles.
 
 I make fabrication drawings and BOMs for plant steelwork and conveyor structures. B.E. Mechanical Engineering, CGPA 8.02.
