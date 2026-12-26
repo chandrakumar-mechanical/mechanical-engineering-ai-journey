@@ -1,5 +1,7 @@
 ![Chandra Kumar K, Mechanical Design Engineer: AutoCAD drawings, SolidWorks, sheet metal, castings, BOM](images/banner.png)
 
+**Website:** [chandrakumar-mechanical.github.io/mechanical-design-portfolio](https://chandrakumar-mechanical.github.io/mechanical-design-portfolio/) | **PDF:** [Design portfolio](https://chandrakumar-mechanical.github.io/mechanical-design-portfolio/portfolio/Chandra_Kumar_K_Design_Portfolio.pdf)
+
 **Contact:** [LinkedIn - Chandra Kumar K](https://www.linkedin.com/in/chandra-kumar-k-mech) | Chennai, Tamil Nadu, India
 
 **Looking for:** Design Engineer, Mechanical Draftsman or Piping Design roles.
